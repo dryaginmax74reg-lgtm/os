@@ -556,8 +556,8 @@ function outing(t,A,layers){
  let passengers=[];
  for(const [a,i] of [[d,0],[m,1]]){
   const u=ease((t-159-i*1.6)/1.45)-ease((t-175-i*1.6)/1.45);
-  if(!u)continue;
-  a.x=mix(a.x,x,u);a.y=mix(850,874,u)-9*Math.sin(Math.PI*u);
+  if(!u){a.y+=34*ease((t-151)/5)*(1-ease((t-181)/5));continue;}
+  a.x=mix(a.x,x,u);a.y=mix(884,874,u)-9*Math.sin(Math.PI*u);
   a.dir=u>.8?1:-1;a.walk=true;a.phase=u*2%1;a.hidden=u>.9;
   if(a.hidden)passengers.push([a.id,i]);
  }
