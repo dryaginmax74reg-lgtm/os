@@ -216,7 +216,7 @@
       tx = clientX - wx * scale; ty = clientY - wy * scale; render();
     }
     viewport.addEventListener('wheel', e => { e.preventDefault(); zoomAt(e.clientX,e.clientY,Math.exp(-e.deltaY*.0012)); hint.classList.add('hide'); }, {passive:false});
-    viewport.addEventListener('pointerdown', e => { dragging=true;moved=false;startX=e.clientX;startY=e.clientY;baseX=tx;baseY=ty;viewport.setPointerCapture(e.pointerId);viewport.classList.add('dragging'); });
+    viewport.addEventListener('pointerdown', e => { if(e.target.closest?.('.hotspot')){dragging=false;moved=false;return;} dragging=true;moved=false;startX=e.clientX;startY=e.clientY;baseX=tx;baseY=ty;viewport.setPointerCapture(e.pointerId);viewport.classList.add('dragging'); });
     viewport.addEventListener('pointermove', e => { if(!dragging)return; const dx=e.clientX-startX,dy=e.clientY-startY;if(Math.hypot(dx,dy)>6)moved=true;tx=baseX+dx;ty=baseY+dy;render(); });
     viewport.addEventListener('pointerup', e => { dragging=false;viewport.classList.remove('dragging');try{viewport.releasePointerCapture(e.pointerId)}catch{} });
     let lastTap=0;
