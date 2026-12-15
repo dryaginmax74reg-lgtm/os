@@ -560,7 +560,7 @@ function frame(now){
    text=z<2?'Максим ставит пластинку':z<16?'Даш, потанцуем?':'И ещё чуть-чуть побудем так…';
    const phase=clamp((z-1.6)/1.7)-ease((z-20)/2);
    d.x+=phase*19;m.x-=phase*19;face(d,m);
-   ctx.save();ctx.translate(639,261);ctx.scale(1,.42);ellipse('#25182a',0,0,14,14);ctx.rotate(z*3);ellipse('#ad4552',0,0,5,5);ellipse('#ffe8b4',3,1,1,1);ctx.restore();
+   ctx.save();ctx.translate(639,253);ctx.scale(1,.42);ellipse('#25182a',0,0,14,14);ctx.rotate(z*3);ellipse('#ad4552',0,0,5,5);ellipse('#ffe8b4',3,1,1,1);ctx.restore();
    if(z>3.3&&z<20){
     d.hidden=m.hidden=true;
     const steps=[0,1,1,2,3,4,5,5,6,5,1,2,3,4,5,6,5,1,1,0];
@@ -636,9 +636,9 @@ function frame(now){
   art(id+pose,x,y-bounce-a.lift,h,dir,a.lean+.009*Math.sin(t*2+ids.indexOf(id)));ctx.globalAlpha=1;
  }
  layers.forEach(fn=>fn());
- if(t>=72&&t<85){
-  let u=ease((t-80)/4);
-  if(t>80)art('rose',mix(598,650,u),mix(293,279,u),42);
+ if(t>=72&&t<102){
+  let u=ease((t-80)/2);
+  if(t>80)art('rose',mix(598,484,u),mix(293,267,u),42-13*u);
  }
  if(t>=intro&&clock<8){
   for(let i=0;i<8;i++){
