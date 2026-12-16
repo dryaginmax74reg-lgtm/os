@@ -1,1 +1,16 @@
-{"base":"6adff18","W0":"audited","W1":"existing likeness reused, review pending","W2-W4":"story A prototype","W5":"device checks pending","production_ready":false}
+{
+  "base": "6adff18",
+  "W0": "audited",
+  "W1": "review pending",
+  "W2-W4": "story A prototype",
+  "W5": "device checks pending",
+  "W6": "partial",
+  "W7": "pending",
+  "production_ready": false,
+  "baseline": {
+    "commit": "1a2936d12e59a811fabf6b720db4f38b6944f4b3",
+    "local": "node --test house-runtime.test.cjs · 5/5",
+    "device": null
+  },
+  "accepted": {}
+}

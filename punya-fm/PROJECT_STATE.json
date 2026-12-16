@@ -8,7 +8,8 @@
     "PUNYA_FM_NARRATIVE(2).json",
     "PUNYA_Motion.zip",
     "PUNYA_FM_Character_Bible.zip",
-    "PUNYA_FM_STAGE_08 (2).zip"
+    "PUNYA_FM_STAGE_08 (2).zip",
+    "PUNYA_FM_ART_PRODUCTION.zip"
   ],
   "runtime": "house-runtime.js",
   "art": {
@@ -23,9 +24,9 @@
     "Новые режимы подключены к истории A. Остальные истории по прежним дорожкам",
     "Опора стоп и перекрытие перилами уточнены только на утреннем маршруте",
     "Физический iPhone ещё не проверен",
-    "Для остальных комнат нужны контактные точки и слои мебели",
+    "Геометрия подготовлена в координатах комнат. Перенос в мир, постановка ног и хват ещё требуют проверки.",
     "Дневной и ночной режимы сейчас меняют освещение. Отдельные дневные истории пока не подключены",
-    "В текущей версии частично адаптированы 18 точек из 96",
+    "См. HOUSE.md для числа адаптаций. У INT-095 расходятся условие и код.",
     "Художественная проверка сцен и звука на устройстве ещё предстоит"
   ],
   "integration": {
@@ -35,5 +36,11 @@
     "code": "sensory.js",
     "save": "punya.sensory.v1",
     "private": "IndexedDB punya.private.1"
-  }
+  },
+  "snapshot": "1a2936d12e59a811fabf6b720db4f38b6944f4b3",
+  "guide": "AGENTS.md",
+  "queue": "BACKLOG.md",
+  "catalog": "HOUSE_DATA.json",
+  "verification": "PROGRESS.json",
+  "backupBranch": "punya-morning-backup-6adff18"
 }
