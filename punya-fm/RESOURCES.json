@@ -1,0 +1,2561 @@
+{
+  "stage": 8,
+  "interactions": [
+    {
+      "id": "INT-001",
+      "zone": "bedroom",
+      "object": "curtains",
+      "object_status": "proposed_anchor",
+      "gesture": "drag",
+      "result": "Открыть шторы, изменить свет",
+      "audio": "cloth",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Шторы 530,495",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-002",
+      "zone": "bedroom",
+      "object": "lamp",
+      "object_status": "registered",
+      "gesture": "hold",
+      "result": "Плавно изменить яркость",
+      "audio": "switch",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Лампа 606,540",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-003",
+      "zone": "bedroom",
+      "object": "cat",
+      "object_status": "actor",
+      "gesture": "stroke",
+      "result": "Мурлыканье и смена позы",
+      "audio": "cat_purr",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Активная кошка в обеих историях",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-004",
+      "zone": "bedroom",
+      "object": "bed",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Сместить край одеяла",
+      "audio": "cloth",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-005",
+      "zone": "bedroom",
+      "object": "book",
+      "object_status": "registered",
+      "gesture": "swipe",
+      "result": "Листать книгу, найти послание",
+      "audio": "paper",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-006",
+      "zone": "bedroom",
+      "object": "coffee_cup",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Запрос утреннего кофе",
+      "audio": "cup",
+      "dispatch": "story",
+      "target": "A",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Талон 06 на чашке",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-007",
+      "zone": "bedroom",
+      "object": "bedside_letter",
+      "object_status": "proposed_anchor",
+      "gesture": "tap",
+      "result": "Открыть голосовое письмо",
+      "audio": "paper",
+      "dispatch": "media",
+      "target": "media:voice",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Конверт 490,563",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-008",
+      "zone": "bedroom",
+      "object": "bed",
+      "object_status": "registered",
+      "gesture": "press",
+      "result": "Мягко деформировать подушку",
+      "audio": "cloth",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-009",
+      "zone": "kitchen",
+      "object": "coffee_machine",
+      "object_status": "registered",
+      "gesture": "hold",
+      "result": "Приготовить кофе",
+      "audio": "coffee",
+      "dispatch": "story",
+      "target": "A",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Кофеварка 645,421",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-010",
+      "zone": "kitchen",
+      "object": "fridge",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Открыть дверцу",
+      "audio": "door",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Холодильник 488,417",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-011",
+      "zone": "kitchen",
+      "object": "pan",
+      "object_status": "registered",
+      "gesture": "rotate",
+      "result": "Наклонить сковороду",
+      "audio": "sizzle",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-012",
+      "zone": "kitchen",
+      "object": "coffee_cup",
+      "object_status": "registered",
+      "gesture": "rotate",
+      "result": "Перемешать ложкой",
+      "audio": "cup",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-013",
+      "zone": "kitchen",
+      "object": "cat_bowls",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Насыпать корм",
+      "audio": "kibble",
+      "dispatch": "scene",
+      "target": "2.7",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-014",
+      "zone": "kitchen",
+      "object": "ingredients",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Подготовить совместную готовку",
+      "audio": "food",
+      "dispatch": "scene",
+      "target": "2.6",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-015",
+      "zone": "kitchen",
+      "object": "grocery_bag",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Разобрать полученный пакет",
+      "audio": "paper",
+      "dispatch": "scene",
+      "target": "2.9",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-016",
+      "zone": "kitchen",
+      "object": "tea_cups",
+      "object_status": "registered",
+      "gesture": "sequence",
+      "result": "Расставить две чашки",
+      "audio": "cup",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-017",
+      "zone": "living",
+      "object": "tv",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Открыть личное видео",
+      "audio": "switch",
+      "dispatch": "media",
+      "target": "media:video",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Домашнее кино у кресла 1127,419",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-018",
+      "zone": "living",
+      "object": "blanket",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Разложить плед",
+      "audio": "cloth",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-019",
+      "zone": "living",
+      "object": "console",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Запрос игры",
+      "audio": "switch",
+      "dispatch": "scene",
+      "target": "3.2",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-020",
+      "zone": "living",
+      "object": "board_game",
+      "object_status": "registered",
+      "gesture": "flick",
+      "result": "Бросить кубик",
+      "audio": "dice",
+      "dispatch": "scene",
+      "target": "3.6",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-021",
+      "zone": "living",
+      "object": "ornament",
+      "object_status": "registered",
+      "gesture": "flick",
+      "result": "Раскачать игрушку",
+      "audio": "chime",
+      "dispatch": "scene",
+      "target": "3.9",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-022",
+      "zone": "living",
+      "object": "garland",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Изменить световой режим",
+      "audio": "switch",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-023",
+      "zone": "living",
+      "object": "sofa",
+      "object_status": "registered",
+      "gesture": "press",
+      "result": "Деформация подушки",
+      "audio": "cloth",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-024",
+      "zone": "living",
+      "object": "vase",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Осмотреть букет и доступное послание",
+      "audio": "paper",
+      "dispatch": "media",
+      "target": "media:voice",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-025",
+      "zone": "music",
+      "object": "midi",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Играть оригинальные отдельные ноты",
+      "audio": "note",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Шесть клавиш пианино утром",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-026",
+      "zone": "music",
+      "object": "midi",
+      "object_status": "registered",
+      "gesture": "sequence",
+      "result": "Играть ритм на пэдах при наличии слоя",
+      "audio": "pad",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-027",
+      "zone": "music",
+      "object": "dj_deck",
+      "object_status": "registered",
+      "gesture": "rotate",
+      "result": "Изменить фильтр разрешённой петли",
+      "audio": "switch",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-028",
+      "zone": "music",
+      "object": "dj_deck",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Смешать разрешённые петли",
+      "audio": "switch",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-029",
+      "zone": "music",
+      "object": "headphones",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Открыть любимый плейлист",
+      "audio": "switch",
+      "dispatch": "media",
+      "target": "media:playlist",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Музыкальная комната 1104,560",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-030",
+      "zone": "music",
+      "object": "vocal_mic",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Запрос совместной записи",
+      "audio": "switch",
+      "dispatch": "story",
+      "target": "D",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-031",
+      "zone": "music",
+      "object": "workstation",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Переключить демонстрационные дорожки",
+      "audio": "switch",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-032",
+      "zone": "music",
+      "object": "speakers",
+      "object_status": "registered",
+      "gesture": "rotate",
+      "result": "Изменить громкость",
+      "audio": "switch",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-033",
+      "zone": "radio",
+      "object": "radio_console",
+      "object_status": "registered",
+      "gesture": "rotate",
+      "result": "Настроить частоту",
+      "audio": "radio_noise",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Приёмник 703,245",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-034",
+      "zone": "radio",
+      "object": "radio_mic",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Открыть радиомодуль",
+      "audio": "switch",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-035",
+      "zone": "radio",
+      "object": "radio_headphones",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Прослушать послание",
+      "audio": "switch",
+      "dispatch": "media",
+      "target": "media:voice",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-036",
+      "zone": "radio",
+      "object": "radio_console",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Перемотать доступную запись",
+      "audio": "tape",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-037",
+      "zone": "radio",
+      "object": "on_air",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Запрос эфира",
+      "audio": "switch",
+      "dispatch": "scene",
+      "target": "5.1",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-038",
+      "zone": "radio",
+      "object": "news_sheet",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Развернуть семейные новости из альбома",
+      "audio": "paper",
+      "dispatch": "media",
+      "target": "media:album",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Альбом на полке 765,268",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-039",
+      "zone": "radio",
+      "object": "guest_mic",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Запрос совместного эфира",
+      "audio": "switch",
+      "dispatch": "scene",
+      "target": "5.6",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-040",
+      "zone": "radio",
+      "object": "radio_console",
+      "object_status": "registered",
+      "gesture": "sequence",
+      "result": "Найти секретную частоту",
+      "audio": "radio_noise",
+      "dispatch": "media",
+      "target": "media:voice",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-041",
+      "zone": "vinyl",
+      "object": "record_collection",
+      "object_status": "registered",
+      "gesture": "swipe",
+      "result": "Листать пластинки",
+      "audio": "paper",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-042",
+      "zone": "vinyl",
+      "object": "record",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Установить пластинку",
+      "audio": "vinyl",
+      "dispatch": "scene",
+      "target": "6.3",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-043",
+      "zone": "vinyl",
+      "object": "turntable",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Опустить иглу",
+      "audio": "vinyl",
+      "dispatch": "scene",
+      "target": "6.3",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-044",
+      "zone": "vinyl",
+      "object": "turntable",
+      "object_status": "registered",
+      "gesture": "rotate",
+      "result": "Изменить визуальную скорость диска",
+      "audio": "switch",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-045",
+      "zone": "vinyl",
+      "object": "record_cover",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Перевернуть обложку с фото",
+      "audio": "paper",
+      "dispatch": "media",
+      "target": "media:album",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-046",
+      "zone": "vinyl",
+      "object": "vinyl_chair",
+      "object_status": "registered",
+      "gesture": "press",
+      "result": "Мягкая деформация кресла",
+      "audio": "cloth",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-047",
+      "zone": "vinyl",
+      "object": "turntable",
+      "object_status": "registered",
+      "gesture": "hold",
+      "result": "Остановить воспроизведение",
+      "audio": "switch",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-048",
+      "zone": "vinyl",
+      "object": "record_collection",
+      "object_status": "registered",
+      "gesture": "sequence",
+      "result": "Найти любимый плейлист",
+      "audio": "paper",
+      "dispatch": "media",
+      "target": "media:playlist",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-049",
+      "zone": "bathroom",
+      "object": "mirror",
+      "object_status": "registered",
+      "gesture": "swipe",
+      "result": "Протереть конденсат",
+      "audio": "wipe",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-050",
+      "zone": "bathroom",
+      "object": "sink",
+      "object_status": "registered",
+      "gesture": "rotate",
+      "result": "Регулировать поток",
+      "audio": "water",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-051",
+      "zone": "bathroom",
+      "object": "bath",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Лопнуть пузырьки",
+      "audio": "bubble",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-052",
+      "zone": "bathroom",
+      "object": "bath",
+      "object_status": "registered",
+      "gesture": "swipe",
+      "result": "Создать круги на воде",
+      "audio": "water",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-053",
+      "zone": "bathroom",
+      "object": "bathroom_stations",
+      "object_status": "registered",
+      "gesture": "press",
+      "result": "Нажать дозатор",
+      "audio": "switch",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-054",
+      "zone": "bathroom",
+      "object": "hairdryer",
+      "object_status": "registered",
+      "gesture": "hold",
+      "result": "Поток воздуха",
+      "audio": "dryer",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-055",
+      "zone": "bathroom",
+      "object": "candle",
+      "object_status": "proposed_anchor",
+      "gesture": "tap",
+      "result": "Изменить мягкий свет",
+      "audio": "switch",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-056",
+      "zone": "bathroom",
+      "object": "cat",
+      "object_status": "actor",
+      "gesture": "stroke",
+      "result": "Осторожная реакция кошки",
+      "audio": "cat_purr",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending",
+      "reuse": "INT-003"
+    },
+    {
+      "id": "INT-057",
+      "zone": "entry",
+      "object": "front_door",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Открыть дверь при свободном проходе",
+      "audio": "door",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-058",
+      "zone": "entry",
+      "object": "keys",
+      "object_status": "proposed_anchor",
+      "gesture": "tap",
+      "result": "Звон ключей",
+      "audio": "keys",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Ключи в мастерской 1193,253",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-059",
+      "zone": "entry",
+      "object": "coat",
+      "object_status": "registered",
+      "gesture": "flick",
+      "result": "Покачать одежду",
+      "audio": "cloth",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-060",
+      "zone": "entry",
+      "object": "mirror",
+      "object_status": "registered",
+      "gesture": "swipe",
+      "result": "Протереть зеркало",
+      "audio": "wipe",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-061",
+      "zone": "entry",
+      "object": "shoes",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Выровнять пару",
+      "audio": "step",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-062",
+      "zone": "entry",
+      "object": "luggage",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Раскрыть чемодан, запрос поездки",
+      "audio": "zip",
+      "dispatch": "story",
+      "target": "K",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-063",
+      "zone": "entry",
+      "object": "bouquet",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Осмотреть полученный букет",
+      "audio": "paper",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-064",
+      "zone": "entry",
+      "object": "cat",
+      "object_status": "actor",
+      "gesture": "stroke",
+      "result": "Погладить встречающую кошку",
+      "audio": "cat_purr",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending",
+      "reuse": "INT-003"
+    },
+    {
+      "id": "INT-065",
+      "zone": "yard_left",
+      "object": "snow",
+      "object_status": "registered",
+      "gesture": "swipe",
+      "result": "Оставить след",
+      "audio": "snow",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-066",
+      "zone": "yard_left",
+      "object": "snow",
+      "object_status": "registered",
+      "gesture": "flick",
+      "result": "Скатать и бросить снежок",
+      "audio": "snow",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-067",
+      "zone": "yard_left",
+      "object": "snowman",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Поправить шарф",
+      "audio": "cloth",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-068",
+      "zone": "yard_left",
+      "object": "birdseed",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Насыпать корм",
+      "audio": "kibble",
+      "dispatch": "scene",
+      "target": "9.8",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-069",
+      "zone": "yard_left",
+      "object": "outdoor_tree",
+      "object_status": "registered",
+      "gesture": "flick",
+      "result": "Стряхнуть снег",
+      "audio": "snow",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-070",
+      "zone": "yard_left",
+      "object": "garland_outdoor",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Волна света",
+      "audio": "switch",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Гирлянда во дворе",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-071",
+      "zone": "yard_left",
+      "object": "camera",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Запрос совместного снимка",
+      "audio": "camera",
+      "dispatch": "scene",
+      "target": "9.6",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-072",
+      "zone": "yard_left",
+      "object": "outdoor_cups",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Запрос горячих напитков",
+      "audio": "cup",
+      "dispatch": "scene",
+      "target": "9.5",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Кофе на скамейке",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-073",
+      "zone": "yard_right",
+      "object": "swing",
+      "object_status": "registered",
+      "gesture": "flick",
+      "result": "Раскачать качели",
+      "audio": "creak",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-074",
+      "zone": "yard_right",
+      "object": "firewood",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Подготовить дрова",
+      "audio": "wood",
+      "dispatch": "scene",
+      "target": "10.1",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-075",
+      "zone": "yard_right",
+      "object": "hearth",
+      "object_status": "registered",
+      "gesture": "hold",
+      "result": "Запрос розжига",
+      "audio": "fire",
+      "dispatch": "scene",
+      "target": "10.2",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-076",
+      "zone": "yard_right",
+      "object": "outdoor_blankets",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Разложить плед",
+      "audio": "cloth",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-077",
+      "zone": "yard_right",
+      "object": "garden_tree",
+      "object_status": "proposed_anchor",
+      "gesture": "flick",
+      "result": "Покачать ветку",
+      "audio": "leaves",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-078",
+      "zone": "yard_right",
+      "object": "sky",
+      "object_status": "registered",
+      "gesture": "sequence",
+      "result": "Соединить звёзды",
+      "audio": "chime",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-079",
+      "zone": "yard_right",
+      "object": "garden_path",
+      "object_status": "registered",
+      "gesture": "swipe",
+      "result": "Волна света фонарей",
+      "audio": "switch",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-080",
+      "zone": "yard_right",
+      "object": "gift",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Открыть подготовленный подарок",
+      "audio": "paper",
+      "dispatch": "scene",
+      "target": "10.9",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-081",
+      "zone": "street",
+      "object": "mailbox",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Открыть ящик с воспоминанием",
+      "audio": "door",
+      "dispatch": "media",
+      "target": "media:album",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-082",
+      "zone": "street",
+      "object": "gate",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Открыть калитку",
+      "audio": "door",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-083",
+      "zone": "street",
+      "object": "bicycle",
+      "object_status": "registered",
+      "gesture": "rotate",
+      "result": "Вращать колесо стоящего велосипеда",
+      "audio": "wheel",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-084",
+      "zone": "street",
+      "object": "doorbell",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Позвонить без создания курьера",
+      "audio": "bell",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Звонок 785,800",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-085",
+      "zone": "street",
+      "object": "dog",
+      "object_status": "actor",
+      "gesture": "tap",
+      "result": "Реакция собаки прохожего",
+      "audio": "dog",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-086",
+      "zone": "street",
+      "object": "sidewalk",
+      "object_status": "registered",
+      "gesture": "swipe",
+      "result": "Смахнуть снег",
+      "audio": "snow",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-087",
+      "zone": "street",
+      "object": "car",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Запрос поездки при доступности",
+      "audio": "car",
+      "dispatch": "scene",
+      "target": "11.11",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-088",
+      "zone": "street",
+      "object": "letter",
+      "object_status": "registered",
+      "gesture": "drag",
+      "result": "Поместить доступное письмо в ящик",
+      "audio": "paper",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-089",
+      "zone": "tram",
+      "object": "tram",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Сопровождать камерой",
+      "audio": "tram",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-090",
+      "zone": "tram",
+      "object": "tram_stop",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Запрос поездки",
+      "audio": "tram",
+      "dispatch": "story",
+      "target": "G",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Остановка в вечерней истории",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-091",
+      "zone": "tram",
+      "object": "tram_doors",
+      "object_status": "registered",
+      "gesture": "tap",
+      "result": "Запрос посадки при остановке",
+      "audio": "door",
+      "dispatch": "scene",
+      "target": "12.4",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-092",
+      "zone": "tram",
+      "object": "tram_window",
+      "object_status": "proposed_anchor",
+      "gesture": "swipe",
+      "result": "Протереть окно",
+      "audio": "wipe",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-093",
+      "zone": "tram",
+      "object": "tram_ticket",
+      "object_status": "proposed_anchor",
+      "gesture": "tap",
+      "result": "Перевернуть билет с фото",
+      "audio": "paper",
+      "dispatch": "media",
+      "target": "media:album",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-094",
+      "zone": "tram",
+      "object": "tram_rail",
+      "object_status": "proposed_anchor",
+      "gesture": "drag",
+      "result": "Упругое движение поручня",
+      "audio": "creak",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    },
+    {
+      "id": "INT-095",
+      "zone": "tram",
+      "object": "tram_bell",
+      "object_status": "proposed_anchor",
+      "gesture": "tap",
+      "result": "Сигнал только при остановке",
+      "audio": "bell",
+      "dispatch": "local",
+      "target": null,
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": "Звонок в движущемся трамвае",
+      "stage": "adapted"
+    },
+    {
+      "id": "INT-096",
+      "zone": "tram",
+      "object": "tram_seat",
+      "object_status": "proposed_anchor",
+      "gesture": "tap",
+      "result": "Запрос совместной поездки",
+      "audio": "tram",
+      "dispatch": "story",
+      "target": "G",
+      "blocked": "local_feedback_only",
+      "requires": [
+        "visible",
+        "anchor_verified",
+        "no_conflicting_lock"
+      ],
+      "cooldown_ms": 1000,
+      "implementation": null,
+      "stage": "pending"
+    }
+  ],
+  "audio": [
+    {
+      "id": "bell",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "bubble",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "camera",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "car",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "cat_purr",
+      "mode": "state_loop_or_gesture",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "chime",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "cloth",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "coffee",
+      "mode": "state_loop_or_gesture",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "creak",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "cup",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "dice",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "dog",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "door",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "dryer",
+      "mode": "state_loop_or_gesture",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "fire",
+      "mode": "state_loop_or_gesture",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "food",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "keys",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "kibble",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "leaves",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "note",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "pad",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "paper",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "radio_noise",
+      "mode": "state_loop_or_gesture",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "sizzle",
+      "mode": "state_loop_or_gesture",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "snow",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "step",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "switch",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "tape",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "tram",
+      "mode": "state_loop_or_gesture",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "vinyl",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "water",
+      "mode": "state_loop_or_gesture",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "wheel",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "wipe",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "wood",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    },
+    {
+      "id": "zip",
+      "mode": "one_shot",
+      "trigger": "contact_frame_or_gesture",
+      "source": "object_anchor",
+      "variants": 3,
+      "cooldown_ms": 250,
+      "stop": "gesture end or world state exit",
+      "asset_status": "procedural_prototype",
+      "source_file": "sensory.js",
+      "license": "original synthesis"
+    }
+  ],
+  "acousticTargets": {
+    "zones": {
+      "bedroom": "clock, wind, breathing",
+      "kitchen": "fridge, cooking",
+      "living": "tv, fireplace if approved",
+      "music": "active music only",
+      "radio": "equipment",
+      "vinyl": "record surface",
+      "bathroom": "ventilation, water",
+      "entry": "muffled street",
+      "yard_left": "birds, wind",
+      "yard_right": "wind, fire",
+      "street": "city, traffic",
+      "tram": "rail, motor"
+    },
+    "crossfade_ms": 700,
+    "wall_attenuation_db": -16,
+    "wall_lowpass_hz": 900,
+    "voice_duck_db": -15,
+    "listener": "camera focus",
+    "max_audible_sources": 10,
+    "weather": [
+      "rain_roof",
+      "rain_glass",
+      "wind",
+      "birds",
+      "snow_steps"
+    ],
+    "surfaces": [
+      "wood",
+      "carpet",
+      "tile",
+      "snow",
+      "asphalt",
+      "tram"
+    ]
+  },
+  "moods": {
+    "quiet": {
+      "effect": "lower intensity",
+      "optional": true
+    },
+    "warm": {
+      "effect": "warm light and calm scenes",
+      "optional": true
+    },
+    "energy": {
+      "effect": "rhythmic licensed music",
+      "optional": true
+    },
+    "memories": {
+      "effect": "album and available recordings",
+      "optional": true
+    },
+    "surprise": {
+      "effect": "hint to existing available content",
+      "optional": true
+    }
+  },
+  "secrets": [
+    {
+      "id": "SEC-01",
+      "interaction_id": "INT-006",
+      "condition": "curtains opened; story A eligible"
+    },
+    {
+      "id": "SEC-02",
+      "interaction_id": "INT-003",
+      "condition": "cat receptive"
+    },
+    {
+      "id": "SEC-03",
+      "interaction_id": "INT-040",
+      "condition": "available voice recording"
+    },
+    {
+      "id": "SEC-04",
+      "interaction_id": "INT-048",
+      "condition": "playlist available"
+    },
+    {
+      "id": "SEC-05",
+      "interaction_id": "INT-049",
+      "condition": "mirror fogged"
+    },
+    {
+      "id": "SEC-06",
+      "interaction_id": "INT-070",
+      "condition": "night; star pattern"
+    },
+    {
+      "id": "SEC-07",
+      "interaction_id": "INT-073",
+      "condition": "album available"
+    },
+    {
+      "id": "SEC-08",
+      "interaction_id": "INT-030",
+      "condition": "story D eligible"
+    },
+    {
+      "id": "SEC-09",
+      "interaction_id": "INT-093",
+      "condition": "album available"
+    },
+    {
+      "id": "SEC-10",
+      "interaction_id": "INT-072",
+      "condition": "gift prepared and story eligible"
+    },
+    {
+      "id": "SEC-11",
+      "interaction_id": "INT-065",
+      "condition": "heart gesture on snow"
+    },
+    {
+      "id": "SEC-12",
+      "interaction_id": "INT-017",
+      "condition": "video available"
+    },
+    {
+      "id": "SEC-13",
+      "interaction_id": "INT-002",
+      "condition": "night; quiet room"
+    },
+    {
+      "id": "SEC-14",
+      "interaction_id": "INT-016",
+      "condition": "two valid cup anchors"
+    }
+  ],
+  "physics": {
+    "swing": {
+      "model": "damped pendulum",
+      "constraint": "measured anchors, no crossing walls or active locks"
+    },
+    "spring": {
+      "model": "damped deformation",
+      "constraint": "measured anchors, no crossing walls or active locks"
+    },
+    "rotation": {
+      "model": "angular inertia",
+      "constraint": "measured anchors, no crossing walls or active locks"
+    },
+    "particles": {
+      "model": "bounded particles",
+      "constraint": "measured anchors, no crossing walls or active locks"
+    },
+    "water": {
+      "model": "decaying ripples",
+      "constraint": "measured anchors, no crossing walls or active locks"
+    },
+    "cloth": {
+      "model": "bounded mesh",
+      "constraint": "measured anchors, no crossing walls or active locks"
+    },
+    "snap": {
+      "model": "valid rest anchor",
+      "constraint": "measured anchors, no crossing walls or active locks"
+    },
+    "hinge": {
+      "model": "limited angle",
+      "constraint": "measured anchors, no crossing walls or active locks"
+    }
+  },
+  "gestures": {
+    "tap_ms": 250,
+    "hold_ms": 450,
+    "drag_css_px": 10,
+    "priority": [
+      "two_finger_camera",
+      "captured_object",
+      "background_camera"
+    ],
+    "cancel": "release pointer capture; rollback uncommitted state",
+    "accessibility": "alternative tap controls; reduced motion"
+  },
+  "personal": {
+    "allowed_types": [
+      "voice",
+      "video",
+      "album",
+      "playlist"
+    ],
+    "items": [],
+    "template": {
+      "id": "",
+      "type": "voice",
+      "title": "",
+      "asset_ref": null,
+      "available_from": null,
+      "placement": null,
+      "privacy": "private",
+      "status": "pending"
+    },
+    "rules": [
+      "No autoplay personal media",
+      "No fake content or invented messages",
+      "Album remains browsable chronologically",
+      "Playlist uses authorized provider links or licensed audio; no ripping",
+      "No public repository for private media",
+      "No extra recordings required from Maxim"
+    ]
+  },
+  "visuals": [
+    "Ткань из фоновой текстуры",
+    "Створка и полки холодильника",
+    "Конверт с печатью",
+    "Индикатор приёмника",
+    "Подсветка предметов"
+  ],
+  "status": "Значения без implementation и условия секретов описывают цели. Для адаптаций действуют ограничения плана."
+}
