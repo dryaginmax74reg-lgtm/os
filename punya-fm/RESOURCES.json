@@ -1,5 +1,5 @@
 {
-  "stage": 8,
+  "stage": 9,
   "interactions": [
     {
       "id": "INT-001",
@@ -19,7 +19,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Шторы 530,495",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 1,
+        "slot": 0,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-002",
@@ -39,7 +45,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Лампа 606,540",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 2,
+        "slot": 1,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-003",
@@ -59,7 +71,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Активная кошка в обеих историях",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 3,
+        "slot": 2,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-004",
@@ -79,7 +97,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 4,
+        "slot": 3,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-005",
@@ -99,7 +123,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 5,
+        "slot": 4,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-006",
@@ -120,7 +150,13 @@
       "cooldown_ms": 1000,
       "implementation": "Талон 06 на чашке",
       "stage": "adapted",
-      "review": "Развести секрет и запрос A"
+      "review": "Развести секрет и запрос A",
+      "air": {
+        "action": 6,
+        "slot": 5,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-007",
@@ -140,7 +176,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Конверт 490,563",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 7,
+        "slot": 6,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-008",
@@ -160,7 +202,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 8,
+        "slot": 7,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-009",
@@ -180,7 +228,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Кофеварка 645,421",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 9,
+        "slot": 0,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-010",
@@ -200,7 +254,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Холодильник 488,417",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 10,
+        "slot": 1,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-011",
@@ -220,7 +280,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 11,
+        "slot": 2,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-012",
@@ -240,7 +306,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 12,
+        "slot": 3,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-013",
@@ -260,7 +332,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 13,
+        "slot": 4,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-014",
@@ -280,7 +358,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 14,
+        "slot": 5,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-015",
@@ -300,7 +384,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 15,
+        "slot": 6,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-016",
@@ -320,7 +410,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 16,
+        "slot": 7,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-017",
@@ -340,7 +436,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Домашнее кино у кресла 1127,419",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 17,
+        "slot": 0,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-018",
@@ -360,7 +462,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 18,
+        "slot": 1,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-019",
@@ -380,7 +488,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 19,
+        "slot": 2,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-020",
@@ -400,7 +514,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 20,
+        "slot": 3,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-021",
@@ -420,7 +540,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 21,
+        "slot": 4,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-022",
@@ -440,7 +566,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 22,
+        "slot": 5,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-023",
@@ -460,7 +592,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 23,
+        "slot": 6,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-024",
@@ -480,7 +618,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 24,
+        "slot": 7,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-025",
@@ -500,7 +644,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Шесть клавиш пианино утром",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 25,
+        "slot": 0,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-026",
@@ -520,7 +670,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 26,
+        "slot": 1,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-027",
@@ -540,7 +696,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 27,
+        "slot": 2,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-028",
@@ -560,7 +722,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 28,
+        "slot": 3,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-029",
@@ -580,7 +748,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Музыкальная комната 1104,560",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 29,
+        "slot": 4,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-030",
@@ -600,7 +774,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 30,
+        "slot": 5,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-031",
@@ -620,7 +800,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 31,
+        "slot": 6,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-032",
@@ -640,7 +826,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 32,
+        "slot": 7,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-033",
@@ -660,7 +852,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Приёмник 703,245",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 33,
+        "slot": 0,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-034",
@@ -680,7 +878,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 34,
+        "slot": 1,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-035",
@@ -700,7 +904,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 35,
+        "slot": 2,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-036",
@@ -720,7 +930,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 36,
+        "slot": 3,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-037",
@@ -740,7 +956,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 37,
+        "slot": 4,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-038",
@@ -760,7 +982,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Альбом на полке 765,268",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 38,
+        "slot": 5,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-039",
@@ -780,7 +1008,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 39,
+        "slot": 6,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-040",
@@ -800,7 +1034,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 40,
+        "slot": 7,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-041",
@@ -820,7 +1060,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 41,
+        "slot": 0,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-042",
@@ -840,7 +1086,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 42,
+        "slot": 1,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-043",
@@ -860,7 +1112,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 43,
+        "slot": 2,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-044",
@@ -880,7 +1138,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 44,
+        "slot": 3,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-045",
@@ -900,7 +1164,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 45,
+        "slot": 4,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-046",
@@ -920,7 +1190,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 46,
+        "slot": 5,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-047",
@@ -940,7 +1216,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 47,
+        "slot": 6,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-048",
@@ -960,7 +1242,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 48,
+        "slot": 7,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-049",
@@ -980,7 +1268,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 49,
+        "slot": 0,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-050",
@@ -1000,7 +1294,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 50,
+        "slot": 1,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-051",
@@ -1020,7 +1320,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 51,
+        "slot": 2,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-052",
@@ -1040,7 +1346,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 52,
+        "slot": 3,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-053",
@@ -1060,7 +1372,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 53,
+        "slot": 4,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-054",
@@ -1080,7 +1398,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 54,
+        "slot": 5,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-055",
@@ -1100,7 +1424,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 55,
+        "slot": 6,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-056",
@@ -1121,7 +1451,13 @@
       "cooldown_ms": 1000,
       "implementation": null,
       "stage": "pending",
-      "reuse": "INT-003"
+      "reuse": "INT-003",
+      "air": {
+        "action": 56,
+        "slot": 7,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-057",
@@ -1141,7 +1477,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 57,
+        "slot": 0,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-058",
@@ -1162,7 +1504,13 @@
       "cooldown_ms": 1000,
       "implementation": "Ключи в мастерской 1193,253",
       "stage": "adapted",
-      "review": "Перенести ключи из мастерской в прихожую"
+      "review": "Перенести ключи из мастерской в прихожую",
+      "air": {
+        "action": 58,
+        "slot": 1,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-059",
@@ -1182,7 +1530,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 59,
+        "slot": 2,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-060",
@@ -1202,7 +1556,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 60,
+        "slot": 3,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-061",
@@ -1222,7 +1582,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 61,
+        "slot": 4,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-062",
@@ -1242,7 +1608,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 62,
+        "slot": 5,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-063",
@@ -1262,7 +1634,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 63,
+        "slot": 6,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-064",
@@ -1283,7 +1661,13 @@
       "cooldown_ms": 1000,
       "implementation": null,
       "stage": "pending",
-      "reuse": "INT-003"
+      "reuse": "INT-003",
+      "air": {
+        "action": 64,
+        "slot": 7,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-065",
@@ -1303,7 +1687,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 65,
+        "slot": 0,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-066",
@@ -1323,7 +1713,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 66,
+        "slot": 1,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-067",
@@ -1343,7 +1739,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 67,
+        "slot": 2,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-068",
@@ -1363,7 +1765,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 68,
+        "slot": 3,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-069",
@@ -1383,7 +1791,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 69,
+        "slot": 4,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-070",
@@ -1403,7 +1817,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Гирлянда во дворе",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 70,
+        "slot": 5,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-071",
@@ -1423,7 +1843,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 71,
+        "slot": 6,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-072",
@@ -1443,7 +1869,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Кофе на скамейке",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 72,
+        "slot": 7,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-073",
@@ -1463,7 +1895,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 73,
+        "slot": 0,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-074",
@@ -1483,7 +1921,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 74,
+        "slot": 1,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-075",
@@ -1503,7 +1947,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 75,
+        "slot": 2,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-076",
@@ -1523,7 +1973,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 76,
+        "slot": 3,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-077",
@@ -1543,7 +1999,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 77,
+        "slot": 4,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-078",
@@ -1563,7 +2025,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 78,
+        "slot": 5,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-079",
@@ -1583,7 +2051,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 79,
+        "slot": 6,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-080",
@@ -1603,7 +2077,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 80,
+        "slot": 7,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-081",
@@ -1623,7 +2103,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 81,
+        "slot": 0,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-082",
@@ -1643,7 +2129,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 82,
+        "slot": 1,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-083",
@@ -1663,7 +2155,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 83,
+        "slot": 2,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-084",
@@ -1683,7 +2181,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Звонок 785,800",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 84,
+        "slot": 3,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-085",
@@ -1703,7 +2207,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 85,
+        "slot": 4,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-086",
@@ -1723,7 +2233,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 86,
+        "slot": 5,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-087",
@@ -1743,7 +2259,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 87,
+        "slot": 6,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-088",
@@ -1763,7 +2285,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 88,
+        "slot": 7,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-089",
@@ -1783,7 +2311,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 89,
+        "slot": 0,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-090",
@@ -1803,7 +2337,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": "Остановка в вечерней истории",
-      "stage": "adapted"
+      "stage": "adapted",
+      "air": {
+        "action": 90,
+        "slot": 1,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-091",
@@ -1823,7 +2363,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 91,
+        "slot": 2,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-092",
@@ -1843,7 +2389,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 92,
+        "slot": 3,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-093",
@@ -1863,7 +2415,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 93,
+        "slot": 4,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-094",
@@ -1883,7 +2441,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 94,
+        "slot": 5,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-095",
@@ -1904,7 +2468,13 @@
       "cooldown_ms": 1000,
       "implementation": "Звонок в движущемся трамвае",
       "stage": "adapted",
-      "review": "Разрешить сигнал только на остановке"
+      "review": "Разрешить сигнал только на остановке",
+      "air": {
+        "action": 95,
+        "slot": 6,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     },
     {
       "id": "INT-096",
@@ -1924,7 +2494,13 @@
       ],
       "cooldown_ms": 1000,
       "implementation": null,
-      "stage": "pending"
+      "stage": "pending",
+      "air": {
+        "action": 96,
+        "slot": 7,
+        "status": "handler_tested",
+        "visual": "pending"
+      }
     }
   ],
   "audio": [
@@ -2560,5 +3136,5 @@
     "Индикатор приёмника",
     "Подсветка предметов"
   ],
-  "status": "implementation — адаптация в прототипе. Цель действия задаёт result. Геометрия новой постановки хранится в HOUSE_DATA.json, подтверждения в PROGRESS.json."
+  "status": "air фиксирует привязку в новой версии. Поля stage и implementation у отдельных записей относятся к date.html. Приёмка на устройстве хранится в PROGRESS.json."
 }

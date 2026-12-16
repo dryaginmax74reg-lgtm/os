@@ -1,8 +1,8 @@
 {
   "base": "6adff18da48c88cadbdf75746bb237acd8a7bec6",
   "testBranch": "punya-morning-test-6adff18",
-  "entry": "punya-fm/date.html",
-  "currentStory": "A / Доброе утро",
+  "entry": "punya-fm/air.html",
+  "currentStory": "A–L",
   "referenceInputs": [
     "PUNYA_FM_WORK_FINAL.zip",
     "PUNYA_FM_NARRATIVE(2).json",
@@ -11,36 +11,47 @@
     "PUNYA_FM_STAGE_08 (2).zip",
     "PUNYA_FM_ART_PRODUCTION.zip"
   ],
-  "runtime": "house-runtime.js",
+  "runtime": "air/play.js",
   "art": {
-    "bed0–bed11": "Утро в спальне",
-    "sleep0–sleep11": "Ходьба и приготовление кофе"
+    "source": "PUNYA_FM_ART_PRODUCTION.zip",
+    "map": "air/panorama.js",
+    "poses": [
+      "studio",
+      "extras",
+      "motion",
+      "winter",
+      "family",
+      "steps",
+      "morning-poses",
+      "snow-art",
+      "portraits"
+    ]
   },
   "previewControls": {
-    "PUNYA FM": "Утро или вечер",
-    "moon": "В утренней истории перебирает четыре режима света и возврат к сценарию"
+    "menu": "Истории, комнаты, сцены, предметы, тайники",
+    "keys": "Пробел, стрелки, Escape, M",
+    "pinch": "Масштаб"
   },
   "knownLimits": [
-    "Новые режимы подключены к истории A. Остальные истории по прежним дорожкам",
-    "Опора стоп и перекрытие перилами уточнены только на утреннем маршруте",
-    "Физический iPhone ещё не проверен",
-    "Геометрия подготовлена в координатах комнат. Перенос в мир, постановка ног и хват ещё требуют проверки.",
-    "Дневной и ночной режимы сейчас меняют освещение. Отдельные дневные истории пока не подключены",
-    "См. HOUSE.md для числа адаптаций. У INT-095 расходятся условие и код.",
-    "Художественная проверка сцен и звука на устройстве ещё предстоит"
+    "Один активный эпизод, переходы местами смонтированы",
+    "Часть действий показана ключевыми позами и эффектами",
+    "Нужна приёмка на iPhone и с личными файлами"
   ],
   "integration": {
-    "stage": 8,
+    "stage": 9,
     "registry": "RESOURCES.json",
     "plan": "DEVELOPMENT.md",
-    "code": "sensory.js",
-    "save": "punya.sensory.v1",
-    "private": "IndexedDB punya.private.1"
+    "code": "air/play.js",
+    "save": "punya.air.2",
+    "private": "IndexedDB punya.private.1",
+    "sensoryPreferences": "punya.sensory.v1",
+    "edition": "air"
   },
   "snapshot": "1a2936d12e59a811fabf6b720db4f38b6944f4b3",
   "guide": "AGENTS.md",
   "queue": "BACKLOG.md",
   "catalog": "HOUSE_DATA.json",
   "verification": "PROGRESS.json",
-  "backupBranch": "punya-morning-backup-6adff18"
+  "backupBranch": "punya-morning-backup-6adff18",
+  "legacyEntry": "punya-fm/date.html"
 }

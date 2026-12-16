@@ -2,15 +2,46 @@
   "base": "6adff18",
   "W0": "audited",
   "W1": "review pending",
-  "W2-W4": "story A prototype",
+  "W2-W4": "keyframe staging and cuts",
   "W5": "device checks pending",
-  "W6": "partial",
-  "W7": "pending",
+  "W6": "96 handlers exercised",
+  "W7": "14 conditions, private content review pending",
   "production_ready": false,
   "baseline": {
     "commit": "1a2936d12e59a811fabf6b720db4f38b6944f4b3",
     "local": "node --test house-runtime.test.cjs · 5/5",
     "device": null
   },
-  "accepted": {}
+  "accepted": {},
+  "edition": "air",
+  "checks": {
+    "environment": "Chromium, Linux, headless",
+    "views": [
+      [
+        320,
+        568
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1440,
+        900
+      ]
+    ],
+    "sceneSamples": 968,
+    "branches": 12,
+    "handlers": 96,
+    "device": null,
+    "formats": [
+      "air.html",
+      "PUNYA-FM.html"
+    ],
+    "manualReview": "selected frames only"
+  }
 }
