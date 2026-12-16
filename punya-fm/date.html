@@ -9,13 +9,13 @@ header{left:12px;top:max(env(safe-area-inset-top),12px);height:44px;padding:0 16
 @media(max-width:600px){header{font-size:10px;letter-spacing:1px;padding:0 10px;left:5px}nav{right:5px}nav button{width:34px}#line{font-size:13px}}
 @media(max-width:355px){nav button{width:30px} header{gap:4px;padding:0 7px}}</style>
 <canvas id="view" aria-label="Зимний дом Даши и Максима"></canvas>
-<header><button id="night" aria-label="Свет в доме">☾</button><button id="period" aria-label="Утро или вечер" style="font:inherit;letter-spacing:1px;width:auto">PUNYA FM</button></header>
+<header><button id="night" aria-label="Время суток и свет">☾</button><button id="period" aria-label="Утро или вечер" style="font:inherit;letter-spacing:1px;width:auto">PUNYA FM</button></header>
 <nav><button id="music" aria-label="Музыка">♫</button><button id="clue" aria-label="Показать секреты">✧</button><button id="minus" aria-label="Отдалить">−</button><button id="plus" aria-label="Приблизить">+</button><button id="home" aria-label="Весь дом">⌂</button></nav>
 <div id="line"><button id="pause" aria-label="Пауза">Ⅱ</button><span id="msg">Восемь окон на вечерний трамвай</span><button id="next" aria-label="Следующая сцена">↠</button></div>
 <div id="boot">Зажигаем окна…</div>
 <div hidden id="world"></div><script src="snow-house.js"></script>
 <script src="cast0.js"></script><script src="cast1.js"></script><script src="cast2.js"></script><script src="trip.js"></script><script src="actions.js"></script>
-<script src="family.js"></script><script src="portraits.js"></script><script src="steps.js"></script><script src="sunrise.js"></script>
+<script src="family.js"></script><script src="portraits.js"></script><script src="steps.js"></script><script src="sunrise.js"></script><script src="house-runtime.js"></script><script src="morning-poses.js"></script>
 <script>
 'use strict';
 const $=id=>document.getElementById(id),cv=$('view'),c=cv.getContext('2d',{alpha:false}),art={},W=1752,H=897,TAU=Math.PI*2;
@@ -31,7 +31,7 @@ function zoom(to,x=innerWidth/2,y=innerHeight/2){
 }
 function center(x,y,scale){z=max(fit,min(2.45,scale));ox=innerWidth/2-x*z;oy=innerHeight/2-y*z;limit()}
 function resize(){
- pixel=min(devicePixelRatio||1,2,3000/innerWidth);cv.width=innerWidth*pixel;cv.height=innerHeight*pixel;cv.style.width=innerWidth+'px';cv.style.height=innerHeight+'px';
+ pixel=min(devicePixelRatio||1,innerWidth<630?1.6:2,Math.sqrt(2300000/(innerWidth*innerHeight)));cv.width=innerWidth*pixel;cv.height=innerHeight*pixel;cv.style.width=innerWidth+'px';cv.style.height=innerHeight+'px';
  fit=min(innerWidth/W,innerHeight/H);center(innerWidth<630?664:836,470,innerWidth<630?innerHeight/H:fit);
 }
 resize();addEventListener('resize',resize);
@@ -156,9 +156,9 @@ function ground(x,y,r){oval(x,y,r,r*.18,'#21152f63')}
 let focusX=600,focusY=311,sparks=[],flips=0,clink=-50,fix=-50,bulbs=true,album=0;
 function spark(x,y){for(let i=0;i<16;i++)sparks.push([x,y,age,i*2.4]);note(660)}
 function duo(n,x,y,h,s=1){ground(x,y,h*.43);img('duo'+n,x,y,h+sin(age*2)*.34,s)}
-function doors(actors){
+function doors(actors,opening=PunyaHouse.door){
  for(let y of floors.slice(0,4))for(let x of [776,940]){
- let q=max(...actors.map(o=>smooth((58-abs(o.x-x))/36)*smooth((30-abs(o.y-y))/18)));
+ let q=max(...actors.map(o=>opening(x,y,o)));
  if(!q)continue;
  let side=x<850?-1:1,w=14+q*12;
  c.save();c.translate(x,y);c.scale(side,1);c.globalAlpha=q;
@@ -334,69 +334,97 @@ function ticket(){
  let lines=voucher.id==='06'?['Талон на кофе от Пуни.','Действует по взаимной договорённости.']:['Давай однажды устроим утро','без будильника.'];
  c.fillText(lines[0],0,5,w-28);c.font='16px Georgia';c.fillText(lines[1],0,29,w-28);c.restore()
 }
-function seekA(v){voucher=null;am=v;paused=false;watch=true;until=0;kitten=cup=-20;$('pause').textContent='Ⅱ'}
+function seekA(v){idleStart=null;lightMode=-1;voucher=null;am=v;paused=false;watch=true;until=0;kitten=cup=-20;$('pause').textContent='Ⅱ'}
 function toggleA(){morning=!morning;portrait=false;card=null;flash=0;finale=-50;seekA(0);try{localStorage.removeItem(savedKey)}catch{}}
 $('period').onclick=toggleA;
-const way=[[615,597],[744,597],[778,592],[824,593],[850,582],[910,543],[910,522],[848,491],[822,456],[779,451],[743,456],[677,456]];
-let miles=[0];for(let i=1;i<way.length;i++)miles.push(miles.at(-1)+hypot(way[i][0]-way[i-1][0],way[i][1]-way[i-1][1]));
-function trail(v){
- let u=unit(v),dist=miles.at(-1)*(u<.08?u*u/.1472:u>.92?1-(1-u)**2/.1472:(u-.04)/.92);
- let i=max(1,miles.findIndex(d=>d>=dist)),[x,y]=way[i-1],[a,b]=way[i],k=(dist-miles[i-1])/(miles[i]-miles[i-1]);
- let steps=Math.round(abs(b-y)/6),q=k*steps;
- return {x:lerp(x,a,k),y:lerp(y,b,steps>2?(q+.32*(smooth(q%1)-q%1))/steps:k),dir:Math.sign(a-x)||1,dist}
+const morningCues={wake,brew,lift,rise,back,give};
+let lightMode=-1,idleStart=null;
+const lightingHours=[7.5,12,17.8,23,NaN];
+function morningState(){
+ if(am>=give+1.1)idleStart??=age;
+ return PunyaHouse.morning(am,max(0,age-(idleStart??age)),morningCues);
 }
-function dawnCamera(t){
- let returning=t>=back,man=trail(returning?1-(t-back)/(give-2-back):(t-9)/(brew-9)),{x,y,dir,dist}=man;
- let lit=smooth(t/32),bed=t<wake?0:t<9?1:t<rise?2:t<back?3:t<give-2?4:t<give?5:t<give+2?6:t<give+5||age-cup<3?7:6;
- let follow=t<9?0:t<brew? smooth((t-9)/2):1;
- follow*=1-smooth((t-lift+1)/2)+smooth((t-back+1)/2)-smooth((t-give+4)/2);
- focusX=lerp(552,x,follow);focusY=lerp(589,y,follow);
- if(watch)center(focusX,focusY-40,min(2.45,innerWidth/276,innerHeight/217));
+function dawnCamera(state,dt){
+ const actor=state.actor;
+ const flank=actor && state.stage==='return' ? min(1,(give-am)/2) : 1;
+ const focus=actor ? lerp(550,actor.x,flank) : state.stage==='coffee'?659:550;
+ const floorY=actor ? lerp(594,actor.y,flank) : state.stage==='coffee'?456:594;
+ const target=max(fit,min(2.45,innerWidth/283,innerHeight/217));
+ const blend=1-Math.exp(-max(dt,.015)*5.5);
+ z=lerp(z,target,blend);
+ ox=lerp(ox,innerWidth/2-focus*z,blend);
+ oy=lerp(oy,innerHeight/2-(floorY-41)*z,blend);
+ focusX=focus;focusY=floorY;limit()
 }
-function dawn(t){
- let returning=t>=back,man=trail(returning?1-(t-back)/(give-2-back):(t-9)/(brew-9)),{x,y,dir,dist}=man;
- let lit=smooth(t/32),bed=t<wake?0:t<9?1:t<rise?2:t<back?3:t<give-2?4:t<give?5:t<give+2?6:t<give+5||age-cup<3?7:6;
- c.save();c.globalAlpha=.27*(1-lit);box(0,0,W,H,'#16204b');c.restore();
- for(let [a,b] of [[532,504],[583,378],[1201,260],[1120,679]]){
- c.save();c.globalAlpha=.15+.47*lit;c.globalCompositeOperation='screen';glow(a,b,103,'#ffd392');
- for(let i=0;i<15;i++)oval(a+sin(age*.36+i*4)*50,b+cos(age*.31+i)*37,.73,.73,'#ffe8b5');c.restore()
+function dawn(t,state){
+ const hour=lightingHours[lightMode]||lerp(6.4,8.35,smooth(t/43));
+ const [r,g,b,a]=PunyaHouse.light(hour);
+ c.save();c.globalAlpha=a;c.globalCompositeOperation=hour>=8&&hour<17?'screen':'source-over';
+ box(0,0,W,H,'rgb('+[r,g,b].map(Math.round).join(',')+')');c.restore();
+ for(let [i,[lx,ly]] of lamps.entries()){
+  if(shadows.has(i))box(i%2?940:448,floors[i>>1]-123,322,123,'#12153194');else glow(lx,ly,29);
+  spot(lx,ly,30,30,()=>{shadows.has(i)?shadows.delete(i):shadows.add(i);note(410,.13)},'Лампа')
  }
- for(let [i,[a,b]] of lamps.entries()){
- if(shadows.has(i))box(i%2?940:448,floors[i>>1]-123,322,123,'#12153194');else glow(a,b,29);
- spot(a,b,30,30,()=>{shadows.has(i)?shadows.delete(i):shadows.add(i);note(410,.13)},'Лампа')
+ let actor=state.actor;
+ if(actor)doors([actor],PunyaHouse.door);
+ const bedArt=art['bed'+state.frame];
+ const bedWidth=107;
+ ground(552,598,49);
+ // Footboard and bed frame stay on the same baseline through all poses.
+ const bedKey='bed'+state.frame;
+ const bedHeight=bedWidth*bedArt.height/bedArt.width;
+ const breathe=.42*sin(age*1.65);
+ img(bedKey,552,597,bedHeight+breathe);
+ spot(520,552,36,32,()=>revealA('18'),'Подушка');
+ if(state.holder==='dasha'){
+  steam(state.frame===9?535:549,536,.45);
+  spot(540,551,30,38,()=>{cup=age;revealA('06')},'Чашка')
  }
- doors([man]);
- spot(521,558,36,37,()=>revealA("18"),"Подушка");function wide(n,a,b,w){let k='am'+n;img(k,a,b,w*art[k].height/art[k].width)}
- ground(550,596,49);wide(bed,550,596+sin(age*1.65)*.37,90);
- if(bed>=6){steam(bed===7?555:558,bed===7?527:537,.45);spot(556,540,37,44,()=>{cup=age;revealA("06")},'Глоток')}
- if(t>=brew&&t<back){
- let n=t<brew+2?8:t<lift-1?9:t<lift?10:11;
- img('am'+n,660,456,89);if(n===9||n===10)steam(651,403,.55)
- }else img('am16',646,456,70);
+ if(state.stage==='coffee'){
+  img('sleep'+state.brewFrame,659,456,85);
+  if(state.brewFrame>=5)steam(646,409,.55)
+ }else img('am16',642,456,70);
  spot(645,421,47,63,()=>seekA(brew),'Сварить кофе');
- if(t>=9&&t<brew||returning){
- let step=dist/52,phase=step%1,face=returning?-dir:dir;
- let key=t>=give?'midle':t>=give-2?'am15':returning?'am'+[12,13,14,13][floor(phase*4)]:'insidem'+floor(phase*6);
- let px=t>=give?615:t>=give-2?615:x;
- ground(px,y,17);img(key,px,y-1.1*abs(sin(step*TAU)),t>=give-2&&t<give?78:88,t>=give-2?1:returning?-face:face);
- if(returning&&t<give-2)steam(x+face*13,y-65,.37)
+ if(actor){
+  const dressed=PunyaHouse.wardrobe('maxim','sleep');
+  const returning=state.stage==='return';
+  const sprite=dressed.prefix+(returning?8+actor.phase:actor.phase);
+  const height=dressed.height*(actor.stairs?.94:1);
+  c.save();
+  c.globalAlpha=1-actor.behindPillar;
+  ground(actor.x,actor.y,17);
+  img(sprite,actor.x,actor.y,height,returning?-actor.direction:actor.direction);
+  if(returning)steam(actor.x+actor.direction*13,actor.y-65,.37);
+  c.restore();
+  if(actor.x>837&&actor.x<920&&actor.y>513&&actor.y<604){
+   // Redraw the actual banister cap in front of the actor.
+   c.save();c.beginPath();c.moveTo(843,565);c.lineTo(913,529);c.lineTo(915,534);c.lineTo(845,570);c.closePath();c.clip();
+   c.drawImage(art.bg,0,0,W,H);c.restore();
+  }
  }
- let q=smooth((t-7)/.85)-smooth((t-give-3)/.86),air=q>0&&q<1;
- let cx=579+q*96,cy=564+q*34-45*sin(q*Math.PI);
- ground(cx,lerp(564,598,q),14);
- img(air?'w9':age-kitten<4?'w11':q?'w8':'w10',cx,cy,air?31:20+.65*cos(age*2.7),t<give?1:-1);
- spot(cx,cy-9,43,27,()=>{kitten=age;note(90,1.8,.07,'triangle');if(t===end)seekA(0)},'Погладить');
- if(age<help){for(let [a,b] of [[cx,cy-25],[645,398],[521,558],...(bed>=6?[[556,530]]:[])])label('✧',a,b)}
- for(let [a,b,r] of snow)if(a<443||a>1270)oval(a+9*sin(age+b),(b+age*12*r)%H,r*.65,r*.65,'#fff9e2bc')
+ const settled=t>=give+3.4;
+ const q=smooth((t-7)/.85)-smooth((t-give-2.5)/.9);
+ const airborne=q>0&&q<1;
+ const resting=settled&&state.frame!==9;
+ const pet=age-kitten<4;
+ const cx=588+q*80-(settled?9:0),cy=568+q*30-34*sin(q*Math.PI);
+ ground(cx,568+q*30,14);
+ img(airborne?'w9':pet?'w11':resting?'w10':q?'w8':'w10',cx,cy,
+  airborne?29:19+.52*cos(age*2.7),t<give?1:-1);
+ spot(cx,cy-7,37,23,()=>{kitten=age;note(90,1.8,.07,'triangle')},'Погладить');
+ if(age<help)for(let [x,y] of [[cx,cy-25],[645,398],[521,544],...(t>=give?[[541,524]]:[])])label('✧',x,y);
+ for(let [x,y,r] of snow)if(x<443||x>1270)oval(x+9*sin(age+y),(y+age*12*r)%H,r*.65,r*.65,'#fff9e2bc')
 }
 
 function frame(now){
- const dt=min(.18,max(0,(now-last)/1000));last=now;
+ if(innerWidth<630&&last&&now-last<32){requestAnimationFrame(frame);return}
+ const dt=min(.09,max(0,(now-last)/1000));last=now;
  if(!paused){age+=dt;if(morning){let old=am;am=min(end,am+dt);if(floor(old)!==floor(am)){try{localStorage.setItem(savedKey,am)}catch{}if([brew,lift,give].includes(floor(am)))note(660)}}else time=(time+dt)%286;melody()}
  let k=stops.findLastIndex(v=>time>=v);if(chapter!==k){chapter=k;if([6,7,8].includes(k))note(932,.8)}
  hit.length=0;c.setTransform(pixel,0,0,pixel,0,0);box(0,0,innerWidth,innerHeight,'#120f20');
- if(morning&&watch)dawnCamera(am);c.save();c.translate(ox,oy);c.scale(z,z);c.beginPath();c.rect(0,0,W,H);c.clip();
- c.drawImage(art.bg,0,0,W,H);if(morning)dawn(am);else render(time,dt);c.restore();
+ const state=morning?morningState():null;
+ if(state&&watch)dawnCamera(state,dt);c.save();c.translate(ox,oy);c.scale(z,z);c.beginPath();c.rect(0,0,W,H);c.clip();
+ c.drawImage(art.bg,0,0,W,H);if(state)dawn(am,state);else render(time,dt);c.restore();
  if(flash&&age>=flash){snapshot();flash=0;box(0,0,innerWidth,innerHeight,'#fff8eacc')}
  if(portrait&&time>=179&&time<197){
  let h=min(innerHeight*.58,innerWidth*.76,390),a=innerWidth/2,b=innerHeight/2+h/2;
@@ -433,7 +461,7 @@ cv.onpointerup=e=>{
  if(e.timeStamp-prevTap<330)zoom(z*1.65,x,y);prevTap=e.timeStamp
 };
 cv.onwheel=e=>{watch=false;e.preventDefault();zoom(z*Math.exp(-e.deltaY*.0015),e.clientX,e.clientY)};
-$('night').onclick=()=>{if(shadows.size)shadows.clear();else lamps.forEach((_,i)=>shadows.add(i))};
+$('night').onclick=()=>{if(morning){lightMode=(lightMode+1)%5;note(440,.2);say(['Утро','День','Вечер','Ночь','Свет по сценарию'][lightMode]);return}if(shadows.size)shadows.clear();else lamps.forEach((_,i)=>shadows.add(i))};
 $('clue').onclick=()=>{if(morning){help=age+6;say('Ищи искры в спальне и на кухне');return}if(collect.size===6){finale=age;return}help=age+7;say('Найди шесть сюрпризов  ·  '+collect.size+'/6')};
 $('music').onclick=()=>music(!playing);
 $('plus').onclick=()=>{watch=false;zoom(z*1.4)};
@@ -446,7 +474,7 @@ document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')$('next').click(
 async function boot(){
  try{
  const sources={...WINTER_ART,bg:$('world').style.backgroundImage.split('data:image').pop().split(')')[0].replace(/["']/g,'').replace(/^/,'data:image')};
- await Promise.all(Object.entries(sources).map(([k,url])=>new Promise((resolve,reject)=>{let a=art[k]=new Image();a.onload=resolve;a.onerror=()=>reject(k);a.src=url})));
+ await Promise.all(Object.entries(sources).filter(([id])=>!/^am(?!16$)\d+$/.test(id)).map(([k,url])=>new Promise((resolve,reject)=>{let a=art[k]=new Image();a.onload=resolve;a.onerror=()=>reject(k);a.src=url})));
  $('boot').remove();requestAnimationFrame(frame)
  }catch(err){$('boot').textContent='Коснись, чтобы загрузить дом заново';$('boot').onclick=()=>location.reload();console.error(err)}
 }
