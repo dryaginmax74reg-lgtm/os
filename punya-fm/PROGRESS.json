@@ -43,5 +43,15 @@
       "PUNYA-FM.html"
     ],
     "manualReview": "selected frames only"
+  },
+  "live": {
+    "entry": "live.html",
+    "test": "live_test.py",
+    "sampledFrames": 594,
+    "stories": 12,
+    "actionSlots": 96,
+    "device": null,
+    "manualReview": "selected frames",
+    "production_ready": false
   }
 }

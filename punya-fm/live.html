@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  /><title>PUNYA FM · Белая ночь</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #130f1c;
+      color: #ffe7bd;
+      font: 15px Arial;
+      overflow: hidden;
+    }
+    canvas {
+      touch-action: none;
+      cursor: grab;
+      display: block;
+    }
+    nav,
+    aside {
+      position: fixed;
+      bottom: max(12px, env(safe-area-inset-bottom));
+      display: flex;
+      align-items: center;
+      border: 1px solid #ffc48052;
+      border-radius: 28px;
+      background: #241625dc;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 6px 20px #210c2244;
+    }
+    nav {
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 2px 6px;
+    }
+    button,
+    select {
+      background: none;
+      color: inherit;
+      border: 0;
+      border-radius: 22px;
+      cursor: pointer;
+      font: inherit;
+      min-width: 40px;
+      height: 40px;
+    }
+    button:hover,
+    button[aria-pressed='true'] {
+      color: white;
+      background: #fdb26242;
+    }
+    svg {
+      width: 20px;
+      height: 20px;
+      vertical-align: middle;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.55;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    #note {
+      position: fixed;
+      pointer-events: none;
+      bottom: calc(72px + env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 9px 18px;
+      font-size: 13px;
+      border-radius: 22px;
+      background: #20101edd;
+      text-align: center;
+      width: max-content;
+      max-width: 90vw;
+      transition: opacity 0.4s;
+    }
+    dialog {
+      border: 1px solid #ffe6aa66;
+      border-radius: 24px;
+      padding: 24px;
+      background: #281a27;
+      color: inherit;
+      width: min(450px, 94vw);
+      max-height: 82dvh;
+    }
+    dialog::backdrop {
+      background: #140f1c99;
+    }
+    dialog button,
+    select {
+      background: #523440;
+      padding: 0 10px;
+    }
+    #closeShelf {
+      float: right;
+    }
+    h2 {
+      font: italic 30px Georgia;
+      margin: 4px 0 24px;
+    }
+    #pages {
+      padding: 18px 0;
+      display: grid;
+      gap: 12px;
+    }
+    #pages > * {
+      max-width: 100%;
+      min-width: 0;
+    }
+    a {
+      color: inherit;
+    }
+    small {
+      display: block;
+      color: #dbb995;
+      margin-top: 12px;
+    }
+    section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+    input {
+      width: 100%;
+      color: inherit;
+      background: #382433;
+      border: none;
+      padding: 10px;
+    }
+    nav button {
+      padding: 0;
+    }
+    @media (max-width: 350px) {
+      nav button {
+        min-width: 36px;
+      }
+    }
+    @media (max-height: 500px) {
+      nav {
+        left: 8px;
+        transform: none;
+        bottom: 6px;
+      }
+      #note {
+        bottom: 56px;
+      }
+    }</style
+  ><canvas id="world" aria-label="Зимний дом Даши и Максима"></canvas>
+  <nav id="controls"></nav>
+  <div id="note">Зажигаем окна…</div>
+  <dialog id="shelf">
+    <button id="closeShelf" aria-label="Закрыть">×</button>
+    <h2 id="shelfTitle">Для Даши</h2>
+    <section>
+      <button data-type="voice">Голос</button><button data-type="video">Кино</button
+      ><button data-type="album">Альбом</button><button data-type="playlist">Музыка</button>
+    </section>
+    <div id="pages"></div>
+    <footer>
+      <label
+        >Атмосфера
+        <select id="mood">
+          <option value="quiet">Тишина</option>
+          <option value="warm">Тепло</option>
+          <option value="energy">Ритм</option>
+          <option value="memories">Воспоминания</option>
+          <option value="surprise">Сюрприз</option>
+        </select></label
+      ><small>Материалы хранятся в этом браузере. Альбом упорядочен по дате файла.</small>
+    </footer>
+  </dialog>
+  <script src="live/base.js"></script>
+  <script src="live/data.js"></script>
+  <script src="live/audio.js"></script>
+  <script src="air/single.js"></script>
+  <script src="live/art0.js"></script>
+  <script src="live/art1.js"></script>
+  <script src="live/art2.js"></script>
+  <script src="live/art3.js"></script>
+  <script src="live/art4.js"></script>
+  <script src="live/art5.js"></script>
+  <script src="live/art6.js"></script>
+  <script src="live/motion.js"></script>
+  <script src="live/stage.js"></script>
+  <script src="live/play.js"></script>
+</html>

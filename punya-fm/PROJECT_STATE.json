@@ -1,7 +1,7 @@
 {
   "base": "6adff18da48c88cadbdf75746bb237acd8a7bec6",
   "testBranch": "punya-morning-test-6adff18",
-  "entry": "punya-fm/air.html",
+  "entry": "punya-fm/live.html",
   "currentStory": "A–L",
   "referenceInputs": [
     "PUNYA_FM_WORK_FINAL.zip",
@@ -11,41 +11,29 @@
     "PUNYA_FM_STAGE_08 (2).zip",
     "PUNYA_FM_ART_PRODUCTION.zip"
   ],
-  "runtime": "air/play.js",
+  "runtime": "live/play.js",
   "art": {
-    "source": "PUNYA_FM_ART_PRODUCTION.zip",
-    "map": "air/panorama.js",
-    "poses": [
-      "studio",
-      "extras",
-      "motion",
-      "winter",
-      "family",
-      "steps",
-      "morning-poses",
-      "snow-art",
-      "portraits"
-    ]
+    "map": "live/art0.js…art6.js",
+    "puppets": "live/motion.js"
   },
   "previewControls": {
-    "menu": "Истории, комнаты, сцены, предметы, тайники",
-    "keys": "Пробел, стрелки, Escape, M",
-    "pinch": "Масштаб"
+    "guide": "LIVE.md"
   },
   "knownLimits": [
-    "Один активный эпизод, переходы местами смонтированы",
-    "Часть действий показана ключевыми позами и эффектами",
-    "Нужна приёмка на iPhone и с личными файлами"
+    "Сокращённая постановка A–L",
+    "Открыта проверка движений и сходства",
+    "Часть жестов, тайники и восстановление остаются в Air",
+    "Нет приёмки на iPhone"
   ],
   "integration": {
     "stage": 9,
     "registry": "RESOURCES.json",
     "plan": "DEVELOPMENT.md",
-    "code": "air/play.js",
-    "save": "punya.air.2",
+    "code": "live/play.js",
+    "save": null,
     "private": "IndexedDB punya.private.1",
     "sensoryPreferences": "punya.sensory.v1",
-    "edition": "air"
+    "edition": "live"
   },
   "snapshot": "1a2936d12e59a811fabf6b720db4f38b6944f4b3",
   "guide": "AGENTS.md",
@@ -53,5 +41,6 @@
   "catalog": "HOUSE_DATA.json",
   "verification": "PROGRESS.json",
   "backupBranch": "punya-morning-backup-6adff18",
-  "legacyEntry": "punya-fm/date.html"
+  "legacyEntry": "punya-fm/date.html",
+  "previous": "punya-fm/air.html"
 }

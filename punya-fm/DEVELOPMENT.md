@@ -1,3 +1,23 @@
+# Сборка Live
+
+Работать внутри punya-fm. Требуются Python 3, Playwright и Chromium. При необходимости указать путь к браузеру в CHROMIUM.
+
+```sh
+python3 sync.py
+python3 sync.py --check
+python3 validate.py
+python3 air_test.py
+python3 live_build.py
+python3 live_test.py live.html
+python3 live_test.py PUNYA-Live.html
+```
+
+Отправляемый файл PUNYA-Live.html создаётся из локальных скриптов. После любых изменений пересобрать. Команды Air нужны для контроля сохранности прежних сцен.
+
+---
+
+## Архив предыдущей сборки Air
+
 # Сборка тестового эфира · 17.12.2026
 
 Точка входа — air.html. Запускать команды из каталога punya-fm. В автономном архиве из корневого каталога. Внешние библиотеки в приложении не используются. Для проверки браузера понадобится Python с Playwright и Chromium, при необходимости задать переменную CHROMIUM с путём к исполняемому файлу.
